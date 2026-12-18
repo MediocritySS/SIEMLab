@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIEM Lab — анализ событий безопасности</title>
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 27 8v8c0 7-6 11-11 13C11 27 5 23 5 16V8Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m10 16 4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></div><div><strong>SIEM<span> Lab</span></strong><small>Мониторинг безопасности</small></div></div>
+      <div class="nav-label">РАБОЧАЯ ОБЛАСТЬ</div>
+      <nav aria-label="Разделы">
+        <button class="nav active" data-page="overview"><span class="nav-icon">▦</span>Обзор</button>
+        <button class="nav" data-page="alerts"><span class="nav-icon">◈</span>Оповещения <span id="nav-count" class="nav-count">0</span></button>
+        <button class="nav" data-page="events"><span class="nav-icon">☷</span>Журнал событий</button>
+        <button class="nav" data-page="import"><span class="nav-icon">⇧</span>Импорт журналов</button>
+      </nav>
+      <div class="nav-label settings-label">КОНФИГУРАЦИЯ</div>
+      <nav aria-label="Конфигурация">
+        <button class="nav" data-page="rules"><span class="nav-icon">⌘</span>Правила корреляции</button>
+        <button class="nav" data-page="model"><span class="nav-icon">◎</span>Нейросетевая модель</button>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span><div><strong>Локальный контур</strong><small>SQLite · Python · BiLSTM</small></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div class="breadcrumb">SIEM Lab <span>/</span> <span id="crumb">Обзор</span></div><div class="top-actions"><span class="pill system" id="health"><i></i> Подключение</span><button class="button secondary compact" id="refresh">↻ Обновить</button></div></header>
+      <section class="page" id="overview">
+        <div class="heading"><div><p class="eyebrow">АНАЛИТИЧЕСКАЯ ПАНЕЛЬ</p><h1>Обзор безопасности</h1><p>Состояние журналов ОС и результаты корреляции событий.</p></div><button class="button primary" data-go="import">＋ Импортировать журналы</button></div>
+        <div class="stats-grid">
+          <article class="stat"><div class="stat-label">Всего событий <span class="stat-icon neutral">☷</span></div><strong id="stat-events">—</strong><span>Нормализованные записи</span></article>
+          <article class="stat"><div class="stat-label">Оповещения <span class="stat-icon amber">◈</span></div><strong id="stat-alerts">—</strong><span>Результаты корреляции</span></article>
+          <article class="stat"><div class="stat-label">Высокая критичность <span class="stat-icon red">!</span></div><strong id="stat-high">—</strong><span>Требуют проверки</span></article>
+          <article class="stat"><div class="stat-label">Источники <span class="stat-icon teal">▣</span></div><strong id="stat-sources">—</strong><span>Уникальные хосты</span></article>
+        </div>
+        <div id="empty-demo" class="info-banner" hidden><div><strong>Начните с учебных данных</strong><p>Загрузите синтетические журналы Windows и Linux с размеченными сценариями.</p></div><button class="button secondary" id="demo-home">Загрузить примеры</button></div>
+        <div class="dashboard-grid">
+          <article class="panel"><div class="panel-head"><div><h2>Распределение событий</h2><p>Количество записей по типам</p></div><span class="tag">Все источники</span></div><div id="event-bars" class="bars"></div></article>
+          <article class="panel"><div class="panel-head"><div><h2>Методы обнаружения</h2><p>Оповещения по детекторам</p></div></div><div id="detector-bars" class="bars"></div><div class="model-status"><span class="status-dot"></span><div><strong id="model-status">Проверка модели…</strong><small id="window-status"></small></div></div><button class="text-button" data-go="model">Подробнее о модели →</button></article>
+        </div>
+        <article class="panel"><div class="panel-head"><div><h2>Последние оповещения</h2><p>Новые сигналы из хранилища</p></div><button class="text-button" data-go="alerts">Все оповещения →</button></div><div class="table-wrap"><table><thead><tr><th>Критичность</th><th>Оповещение</th><th>Источник</th><th>Детектор</th><th>Время UTC</th></tr></thead><tbody id="recent-alerts"></tbody></table></div></article>
+      </section>
+      <section class="page" id="alerts" hidden>
+        <div class="heading"><div><p class="eyebrow">КОРРЕЛЯЦИЯ</p><h1>Оповещения безопасности</h1><p>Изучите связанные события, вероятность и веса внимания.</p></div><button class="button secondary" id="recalculate">↻ Повторить корреляцию</button></div>
+        <article class="panel"><div class="filters"><label class="field grow">Поиск<input id="alert-search" placeholder="Название, источник или правило"></label><label class="field">Критичность<select id="alert-severity"><option value="">Все уровни</option><option value="high">Высокая</option><option value="medium">Средняя</option><option value="low">Низкая</option></select></label><label class="field">Детектор<select id="alert-detector"><option value="">Все</option><option value="rule">Правила</option><option value="neural">BiLSTM</option></select></label></div><div class="table-wrap"><table><thead><tr><th>Уровень</th><th>Оповещение</th><th>Источник</th><th>Вероятность</th><th>События</th><th>Время UTC</th></tr></thead><tbody id="alerts-body"></tbody></table></div><div class="pagination" id="alert-pagination"></div></article>
+      </section>
+      <section class="page" id="events" hidden>
+        <div class="heading"><div><p class="eyebrow">ХРАНИЛИЩЕ</p><h1>Журнал событий</h1><p>Нормализованные записи Windows и Linux с исходным содержимым.</p></div><button class="button primary" data-go="import">＋ Импортировать</button></div>
+        <article class="panel"><div class="filters"><label class="field grow">Поиск<input id="event-search" placeholder="Хост, пользователь, исходная запись"></label><label class="field">Тип события<select id="event-type"><option value="">Все типы</option></select></label><label class="field">Результат<select id="event-result"><option value="">Все</option><option value="success">Успех</option><option value="failure">Ошибка</option><option value="unknown">Неизвестно</option></select></label></div><div class="table-wrap"><table><thead><tr><th>Время UTC</th><th>Источник</th><th>Тип</th><th>Субъект</th><th>Объект</th><th>Результат</th></tr></thead><tbody id="events-body"></tbody></table></div><div class="pagination" id="event-pagination"></div></article>
+      </section>
+      <section class="page" id="import" hidden>
+        <div class="heading"><div><p class="eyebrow">СБОР И НОРМАЛИЗАЦИЯ</p><h1>Импорт журналов</h1><p>Добавьте локальные файлы или вставьте текст журнала.</p></div></div>
+        <article class="panel live-collector">
+          <div class="panel-head"><div><span class="tag">Автоматический сбор Windows</span><h2>Проверить журнал этого компьютера</h2><p>Выгрузка журнала → конвертация в JSON → импорт → анализ правилами и BiLSTM.</p></div><span class="pill system"><i></i> Локально</span></div>
+          <form id="collect-form">
+            <div class="collect-controls">
+              <label class="field grow">Журнал Windows<select id="collect-channel"><option value="Security">Security — Безопасность</option><option value="System">System — Система</option><option value="Application">Application — Приложение</option></select></label>
+              <label class="field">Последних событий<input type="number" id="collect-count" min="1" max="5000" step="1" value="500" required></label>
+              <button type="submit" class="button primary" id="collect-button">⇩ Получить и проверить журнал</button>
+            </div>
+            <p class="fine">Для Security могут потребоваться права администратора. System и Application не содержат полного набора событий безопасности. Журналы обрабатываются только локально.</p>
+            <div id="collect-progress" role="status" aria-live="polite" class="muted"></div>
+          </form>
+          <div class="result" id="collect-result" role="status" aria-live="polite" hidden></div>
+        </article>
+        <div class="import-grid"><article class="panel"><h2>Загрузить журнал</h2><form id="import-form"><div class="form-row"><label class="field grow">Формат<select id="format"><option value="auto">Автоопределение</option><option value="linux">Linux auth.log / syslog</option><option value="windows-json">Windows JSON / JSONL</option><option value="windows-xml">Windows XML</option><option value="windows-csv">Windows CSV</option><option value="windows-text">Windows текст</option></select></label><label class="field">Год (для syslog)<input id="year" type="number" min="1970" max="2100"></label></div><label class="upload" for="file"><span class="upload-icon">⇧</span><strong id="file-label">Выберите файл журнала</strong><small>LOG, TXT, CSV, JSON, XML · до 15 МБ</small><input id="file" type="file" accept=".log,.txt,.csv,.json,.jsonl,.xml"></label><label class="field">Или текст записи<textarea id="log-text" rows="9" placeholder="Вставьте сюда записи журнала…"></textarea></label><div class="form-actions"><button type="submit" class="button primary" id="import-button">Импортировать и проанализировать</button><span class="muted" id="import-progress" aria-live="polite"></span></div></form><div id="import-result" class="result" hidden></div></article><article class="panel demo-panel"><span class="tag">Учебный набор</span><h2>Демонстрационные данные</h2><p>512 синтетических событий с легитимной активностью и тестовыми последовательностями четырёх типов.</p><ul class="checklist"><li>Ошибки входа с последующей аутентификацией</li><li>Повышение привилегий и необычный процесс</li><li>Потенциально необычное удалённое ПО</li><li>Очистка журнала</li></ul><button class="button secondary" id="demo-import">Загрузить учебный набор</button><p class="fine">События сохраняются в локальной базе. Повторный импорт одинаковых записей не создаёт дубликаты. Никакие команды из журналов не исполняются.</p></article></div>
+      </section>
+      <section class="page" id="rules" hidden>
+        <div class="heading"><div><p class="eyebrow">СИГНАТУРНЫЙ ДЕТЕКТОР</p><h1>Правила корреляции</h1><p>Управляйте последовательностями событий и временными окнами.</p></div><button class="button secondary" id="edit-rules">Редактор JSON</button></div>
+        <div id="rules-list" class="rules-grid"></div><article class="panel" id="rule-editor" hidden><h2>Декларативная конфигурация</h2><p>Измените параметры существующих правил или добавьте новое. При сохранении результаты пересчитываются.</p><textarea id="rules-json" rows="18" spellcheck="false"></textarea><div class="form-actions"><button class="button primary" id="save-rules">Сохранить правила</button><button class="button secondary" id="cancel-rules">Отмена</button></div></article>
+      </section>
+      <section class="page" id="model" hidden>
+        <div class="heading"><div><p class="eyebrow">НЕЙРОСЕТЕВАЯ КОРРЕЛЯЦИЯ</p><h1>Модель BiLSTM + Attention</h1><p>Бинарная классификация последовательностей и интерпретация результатов.</p></div><span class="pill system" id="model-health">Проверка модели</span></div>
+        <div id="model-content"></div>
+      </section>
+      <footer>SIEM Lab <span>·</span> Учебный прототип средства защиты информации <span>·</span> Локальная обработка</footer>
+    </main>
+  </div>
+  <dialog id="detail"><div class="dialog-head"><div><p class="eyebrow" id="detail-kicker">СОБЫТИЕ</p><h2 id="detail-title"></h2></div><button class="close" id="close-detail" aria-label="Закрыть">×</button></div><div id="detail-content"></div><div class="dialog-footer"><button class="button secondary" id="detail-close-bottom">Закрыть</button><a class="button primary" id="export-alert" href="#" hidden>⇩ Экспорт JSON</a></div></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

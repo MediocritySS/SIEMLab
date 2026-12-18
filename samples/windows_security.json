@@ -1,0 +1,3050 @@
+[
+  {
+    "TimeCreated": "2025-09-01T02:11:09.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "services.exe"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:11:14.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:11:28.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "services.exe"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:11:38.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:11:52.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:11:54.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "explorer.exe",
+      "NewProcessName": "explorer.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:12:09.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "192.0.2.245",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:12:14.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "192.0.2.245",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:12:22.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "notepad.exe",
+      "NewProcessName": "notepad.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:12:24.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:12:36.000+00:00",
+    "Computer": "win-02",
+    "EventID": 5156,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "203.0.113.4",
+      "ProcessName": "browser"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:12:43.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:12:53.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "192.0.2.245",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:13:01.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:13:16.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "explorer.exe",
+      "NewProcessName": "explorer.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:13:30.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "192.0.2.245",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:13:34.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:13:46.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "192.0.2.245",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:14:00.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "192.0.2.245",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:14:11.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "192.0.2.245",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:14:23.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "192.0.2.245",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:14:28.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "192.0.2.245",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:14:33.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "192.0.2.245",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:14:44.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "192.0.2.245",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:14:58.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "192.0.2.245",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:15:02.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:15:16.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:15:23.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "192.0.2.245",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:15:33.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "services.exe"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:15:35.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:15:46.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T02:16:01.000+00:00",
+    "Computer": "win-02",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "alice",
+      "SubjectUserName": "alice",
+      "IpAddress": "192.0.2.245",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:18:08.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.35",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:18:10.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.35",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:18:25.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:18:29.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.35",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:18:43.000+00:00",
+    "Computer": "win-03",
+    "EventID": 5156,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "203.0.113.4",
+      "ProcessName": "browser"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:18:57.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:19:00.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.35",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:19:03.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:19:05.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "198.51.100.66",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:19:19.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:19:31.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "sudo"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:19:42.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "198.51.100.85",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:19:50.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.35",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:20:00.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.35",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:20:06.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.35",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:20:12.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "cron",
+      "NewProcessName": "cron",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:20:15.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.35",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:20:28.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "sudo"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:20:35.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:20:42.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:20:55.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:21:06.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:21:08.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:21:15.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.35",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:21:18.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.35",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:21:26.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:21:30.000+00:00",
+    "Computer": "win-03",
+    "EventID": 5156,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "203.0.113.4",
+      "ProcessName": "browser"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:21:41.000+00:00",
+    "Computer": "win-03",
+    "EventID": 5156,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "203.0.113.4",
+      "ProcessName": "browser"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:21:46.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "sudo"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:21:58.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.35",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:22:07.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T04:22:12.000+00:00",
+    "Computer": "win-03",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.35",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:11:05.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "notepad.exe",
+      "NewProcessName": "notepad.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:11:09.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "192.0.2.70",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:11:21.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "198.51.100.239",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:11:25.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:11:38.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:11:50.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "192.0.2.70",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:11:57.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "cron",
+      "NewProcessName": "cron",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:12:06.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "explorer.exe",
+      "NewProcessName": "explorer.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:12:20.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:12:28.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "192.0.2.70",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:12:41.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "sudo"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:12:54.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:13:08.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:13:14.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:13:18.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "192.0.2.70",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:13:30.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:13:32.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:13:37.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:13:45.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:13:50.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "192.0.2.70",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:13:57.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:13:59.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "explorer.exe",
+      "NewProcessName": "explorer.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:14:05.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "198.51.100.103",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:14:18.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "192.0.2.70",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:14:20.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:14:29.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "sudo"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:14:33.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:14:44.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "192.0.2.70",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:14:52.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "anydesk.exe",
+      "NewProcessName": "anydesk.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:15:06.000+00:00",
+    "Computer": "win-06",
+    "EventID": 5156,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "203.0.113.4",
+      "ProcessName": "browser"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:15:11.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "-",
+      "ProcessName": "explorer.exe",
+      "NewProcessName": "explorer.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T10:15:21.000+00:00",
+    "Computer": "win-06",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "ivan",
+      "SubjectUserName": "ivan",
+      "IpAddress": "192.0.2.70",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:57:12.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "notepad.exe",
+      "NewProcessName": "notepad.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:57:27.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:57:41.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.233",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:57:47.000+00:00",
+    "Computer": "win-07",
+    "EventID": 5156,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "203.0.113.4",
+      "ProcessName": "browser"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:57:52.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:58:02.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.233",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:58:12.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "cron",
+      "NewProcessName": "cron",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:58:21.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "198.51.100.180",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:58:32.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:58:39.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:58:51.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "198.51.100.203",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:59:03.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "sudo"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:59:17.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:59:24.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:59:34.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.233",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:59:39.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "sudo"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:59:53.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T12:59:58.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "sudo"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T13:00:04.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T13:00:09.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.233",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T13:00:15.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.233",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T13:00:28.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "sudo"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T13:00:36.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.233",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T13:00:43.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "sudo"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T13:00:53.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T13:01:00.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T13:01:02.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T13:01:06.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T13:01:11.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "192.0.2.233",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T13:01:24.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T13:01:32.000+00:00",
+    "Computer": "win-07",
+    "EventID": 5156,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "203.0.113.4",
+      "ProcessName": "browser"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T13:01:46.000+00:00",
+    "Computer": "win-07",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "svc_backup",
+      "SubjectUserName": "svc_backup",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:19:10.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:19:12.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:19:24.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:19:38.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.79",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:19:40.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:19:42.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:19:45.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.79",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:19:48.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "notepad.exe",
+      "NewProcessName": "notepad.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:19:59.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:20:01.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "198.51.100.157",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:20:06.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:20:09.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.79",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:20:17.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.79",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:20:23.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "services.exe"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:20:28.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:20:36.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:20:38.000+00:00",
+    "Computer": "win-10",
+    "EventID": 5156,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "203.0.113.4",
+      "ProcessName": "browser"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:20:50.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "198.51.100.202",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:21:04.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "services.exe"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:21:10.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:21:23.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "198.51.100.201",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:21:37.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "cron",
+      "NewProcessName": "cron",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:21:45.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:21:51.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:21:58.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.79",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:22:03.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.79",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:22:16.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.79",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:22:21.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.79",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:22:27.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.79",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:22:33.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.79",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:22:45.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.79",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T18:23:00.000+00:00",
+    "Computer": "win-10",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.79",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:41:03.000+00:00",
+    "Computer": "win-11",
+    "EventID": 5156,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "203.0.113.4",
+      "ProcessName": "browser"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:41:16.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:41:21.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "notepad.exe",
+      "NewProcessName": "notepad.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:41:24.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "cron",
+      "NewProcessName": "cron",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:41:26.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "explorer.exe",
+      "NewProcessName": "explorer.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:41:28.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:41:31.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.209",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:41:38.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:41:47.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.209",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:41:55.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "notepad.exe",
+      "NewProcessName": "notepad.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:42:09.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:42:12.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.209",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:42:24.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "cron",
+      "NewProcessName": "cron",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:42:37.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:42:52.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "198.51.100.253",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:43:02.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:43:11.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.209",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:43:14.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:43:24.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:43:36.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:43:46.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:43:49.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "explorer.exe",
+      "NewProcessName": "explorer.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:44:02.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.209",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:44:10.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:44:25.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.209",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:44:33.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:44:43.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "services.exe"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:44:48.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "192.0.2.209",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:45:02.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:45:06.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "notepad.exe",
+      "NewProcessName": "notepad.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:45:18.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "notepad.exe",
+      "NewProcessName": "notepad.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-01T20:45:32.000+00:00",
+    "Computer": "win-11",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "operator",
+      "SubjectUserName": "operator",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:57:14.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "cron",
+      "NewProcessName": "cron",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:57:23.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "notepad.exe",
+      "NewProcessName": "notepad.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:57:34.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "services.exe"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:57:49.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "cron",
+      "NewProcessName": "cron",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:57:55.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:58:01.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.235",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:58:09.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:58:14.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:58:20.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "services.exe"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:58:29.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.235",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:58:34.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:58:40.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "198.51.100.209",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:58:53.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:59:00.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "notepad.exe",
+      "NewProcessName": "notepad.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:59:08.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "explorer.exe",
+      "NewProcessName": "explorer.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:59:14.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.235",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:59:23.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:59:38.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.235",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:59:43.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.235",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T02:59:53.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.235",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T03:00:00.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "services.exe"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T03:00:13.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "notepad.exe",
+      "NewProcessName": "notepad.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T03:00:23.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "services.exe"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T03:00:26.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T03:00:28.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.235",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T03:00:43.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.235",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T03:00:51.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "services.exe"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T03:00:53.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "198.51.100.152",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T03:00:59.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.235",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T03:01:09.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.235",
+      "ProcessName": "winlogon"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T03:01:18.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.235",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T03:01:28.000+00:00",
+    "Computer": "win-14",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "rustdesk",
+      "NewProcessName": "rustdesk",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:15:13.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:15:24.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "198.51.100.240",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:15:34.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.59",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:15:41.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "198.51.100.55",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:15:52.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "198.51.100.19",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:16:01.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:16:14.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "198.51.100.19",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:16:20.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "198.51.100.180",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:16:35.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.59",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:16:38.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:16:43.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:16:51.000+00:00",
+    "Computer": "win-15",
+    "EventID": 5156,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "203.0.113.4",
+      "ProcessName": "browser"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:17:00.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:17:07.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:17:16.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:17:31.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "sudo"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:17:38.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.59",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:17:51.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "python",
+      "NewProcessName": "python",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:17:54.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:17:58.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "bash",
+      "NewProcessName": "bash",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:18:13.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "198.51.100.29",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:18:24.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4624,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "192.0.2.59",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:18:31.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:18:42.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:18:57.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "systemd",
+      "NewProcessName": "systemd",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:19:00.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "198.51.100.5",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:19:13.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4672,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "sudo"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:19:18.000+00:00",
+    "Computer": "win-15",
+    "EventID": 5156,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "203.0.113.4",
+      "ProcessName": "browser"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:19:26.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4625,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "198.51.100.181",
+      "ProcessName": "sshd"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:19:28.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4663,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "document.txt",
+      "ObjectName": "document.txt"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:19:34.000+00:00",
+    "Computer": "win-15",
+    "EventID": 4688,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "-",
+      "ProcessName": "office.exe",
+      "NewProcessName": "office.exe",
+      "CommandLine": "-"
+    }
+  },
+  {
+    "TimeCreated": "2025-09-02T04:19:45.000+00:00",
+    "Computer": "win-15",
+    "EventID": 5156,
+    "EventData": {
+      "TargetUserName": "olga",
+      "SubjectUserName": "olga",
+      "IpAddress": "203.0.113.4",
+      "ProcessName": "browser"
+    }
+  }
+]

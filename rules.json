@@ -1,0 +1,39 @@
+[
+  {
+    "id": "BRUTE_FORCE", "name": "Подбор пароля с успешным входом",
+    "description": "Не менее пяти ошибок входа с одного адреса, затем успешная аутентификация.",
+    "enabled": true, "severity": "high", "window_seconds": 300,
+    "group_by": ["source", "subject", "ip"], "required": ["subject", "ip"],
+    "steps": [
+      {"event_type": "auth_failure", "count": 5},
+      {"event_type": "auth_success", "count": 1}
+    ]
+  },
+  {
+    "id": "PRIVILEGE_PROCESS", "name": "Подозрительный процесс после повышения привилегий",
+    "description": "Повышение привилегий с последующим запуском потенциально опасного интерпретатора или сетевой утилиты.",
+    "enabled": true, "severity": "high", "window_seconds": 300,
+    "group_by": ["source", "subject"], "required": ["subject"],
+    "steps": [
+      {"event_type": "privilege", "result": "success"},
+      {"event_type": "process", "process_in": ["powershell.exe", "pwsh.exe", "nc", "ncat", "netcat"]}
+    ]
+  },
+  {
+    "id": "REMOTE_ACCESS", "name": "Необычное средство удалённого доступа",
+    "description": "Успешный вход и запуск средства удалённой поддержки. Требуется проверка легитимности.",
+    "enabled": true, "severity": "medium", "window_seconds": 600,
+    "group_by": ["source", "subject"], "required": ["subject"],
+    "steps": [
+      {"event_type": "auth_success"},
+      {"event_type": "process", "process_in": ["anydesk.exe", "anydesk", "teamviewer.exe", "teamviewer", "rustdesk.exe", "rustdesk"]}
+    ]
+  },
+  {
+    "id": "LOG_CLEAR", "name": "Очистка или остановка журнала аудита",
+    "description": "Событие очистки журнала Windows Security или остановки Linux-аудита.",
+    "enabled": true, "severity": "high", "window_seconds": 60,
+    "group_by": ["source"], "required": [],
+    "steps": [{"event_type": "log_clear"}]
+  }
+]

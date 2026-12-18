@@ -1,0 +1,164 @@
+[
+  {
+    "source": "lnx-01",
+    "platform": "linux",
+    "scenario": "normal",
+    "label": 0,
+    "event_count": 32,
+    "marked_timestamps": []
+  },
+  {
+    "source": "win-02",
+    "platform": "windows",
+    "scenario": "brute_force",
+    "label": 1,
+    "event_count": 32,
+    "marked_timestamps": [
+      "2025-09-01T02:13:46.000+00:00",
+      "2025-09-01T02:14:00.000+00:00",
+      "2025-09-01T02:14:11.000+00:00",
+      "2025-09-01T02:14:23.000+00:00",
+      "2025-09-01T02:14:28.000+00:00",
+      "2025-09-01T02:14:33.000+00:00"
+    ]
+  },
+  {
+    "source": "win-03",
+    "platform": "windows",
+    "scenario": "normal",
+    "label": 0,
+    "event_count": 32,
+    "marked_timestamps": []
+  },
+  {
+    "source": "lnx-04",
+    "platform": "linux",
+    "scenario": "privilege_process",
+    "label": 1,
+    "event_count": 32,
+    "marked_timestamps": [
+      "2025-09-01T07:00:57.000+00:00",
+      "2025-09-01T07:01:08.000+00:00",
+      "2025-09-01T07:01:11.000+00:00"
+    ]
+  },
+  {
+    "source": "lnx-05",
+    "platform": "linux",
+    "scenario": "normal",
+    "label": 0,
+    "event_count": 32,
+    "marked_timestamps": []
+  },
+  {
+    "source": "win-06",
+    "platform": "windows",
+    "scenario": "remote_access",
+    "label": 1,
+    "event_count": 32,
+    "marked_timestamps": [
+      "2025-09-01T10:14:44.000+00:00",
+      "2025-09-01T10:14:52.000+00:00"
+    ]
+  },
+  {
+    "source": "win-07",
+    "platform": "windows",
+    "scenario": "normal",
+    "label": 0,
+    "event_count": 32,
+    "marked_timestamps": []
+  },
+  {
+    "source": "lnx-08",
+    "platform": "linux",
+    "scenario": "log_clear",
+    "label": 1,
+    "event_count": 32,
+    "marked_timestamps": [
+      "2025-09-01T14:17:25.000+00:00"
+    ]
+  },
+  {
+    "source": "lnx-09",
+    "platform": "linux",
+    "scenario": "normal",
+    "label": 0,
+    "event_count": 32,
+    "marked_timestamps": []
+  },
+  {
+    "source": "win-10",
+    "platform": "windows",
+    "scenario": "brute_force",
+    "label": 1,
+    "event_count": 32,
+    "marked_timestamps": [
+      "2025-09-01T18:21:58.000+00:00",
+      "2025-09-01T18:22:03.000+00:00",
+      "2025-09-01T18:22:16.000+00:00",
+      "2025-09-01T18:22:21.000+00:00",
+      "2025-09-01T18:22:27.000+00:00",
+      "2025-09-01T18:22:33.000+00:00",
+      "2025-09-01T18:22:45.000+00:00",
+      "2025-09-01T18:23:00.000+00:00"
+    ]
+  },
+  {
+    "source": "win-11",
+    "platform": "windows",
+    "scenario": "normal",
+    "label": 0,
+    "event_count": 32,
+    "marked_timestamps": []
+  },
+  {
+    "source": "lnx-12",
+    "platform": "linux",
+    "scenario": "privilege_process",
+    "label": 1,
+    "event_count": 32,
+    "marked_timestamps": [
+      "2025-09-01T22:21:00.000+00:00",
+      "2025-09-01T22:21:04.000+00:00",
+      "2025-09-01T22:21:15.000+00:00"
+    ]
+  },
+  {
+    "source": "lnx-13",
+    "platform": "linux",
+    "scenario": "normal",
+    "label": 0,
+    "event_count": 32,
+    "marked_timestamps": []
+  },
+  {
+    "source": "win-14",
+    "platform": "windows",
+    "scenario": "remote_access",
+    "label": 1,
+    "event_count": 32,
+    "marked_timestamps": [
+      "2025-09-02T03:01:18.000+00:00",
+      "2025-09-02T03:01:28.000+00:00"
+    ]
+  },
+  {
+    "source": "win-15",
+    "platform": "windows",
+    "scenario": "normal",
+    "label": 0,
+    "event_count": 32,
+    "marked_timestamps": []
+  },
+  {
+    "source": "lnx-16",
+    "platform": "linux",
+    "scenario": "log_clear",
+    "label": 1,
+    "event_count": 32,
+    "marked_timestamps": [
+      "2025-09-02T06:10:37.000+00:00"
+    ]
+  }
+]

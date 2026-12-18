@@ -1,0 +1,77 @@
+{
+  "demo": {
+    "events": 512,
+    "seconds": 0.15134690000013507,
+    "events_per_second": 3382.956638025246,
+    "database_bytes": 528384,
+    "peak_process_rss_bytes": 199143424,
+    "scores": {
+      "rule": {
+        "scenarios_detected": 8,
+        "scenarios_total": 8,
+        "recall": 1.0,
+        "alerts": 8,
+        "correct_alerts": 8,
+        "normal_activity_alerts": 0,
+        "unmatched_alerts": 0,
+        "false_alert_share": 0.0
+      },
+      "neural": {
+        "scenarios_detected": 7,
+        "scenarios_total": 8,
+        "recall": 0.875,
+        "alerts": 10,
+        "correct_alerts": 7,
+        "normal_activity_alerts": 3,
+        "unmatched_alerts": 0,
+        "false_alert_share": 0.3
+      },
+      "hybrid": {
+        "scenarios_detected": 8,
+        "scenarios_total": 8,
+        "recall": 1.0,
+        "alerts": 18,
+        "correct_alerts": 15,
+        "normal_activity_alerts": 3,
+        "unmatched_alerts": 0,
+        "false_alert_share": 0.16666666666666666
+      }
+    },
+    "imports": [
+      {
+        "parsed": 256,
+        "inserted": 256,
+        "duplicates": 0,
+        "errors": [],
+        "errors_count": 0,
+        "alerts": 10,
+        "seconds": 0.0748
+      },
+      {
+        "parsed": 256,
+        "inserted": 256,
+        "duplicates": 0,
+        "errors": [],
+        "errors_count": 0,
+        "alerts": 18,
+        "seconds": 0.0754
+      }
+    ]
+  },
+  "benchmark": {
+    "events": 5120,
+    "seconds": 1.055844800000159,
+    "events_per_second": 4849.1975335761745,
+    "database_bytes": 5087232,
+    "peak_process_rss_bytes": 208658432,
+    "alerts": 222,
+    "parse_errors": 0
+  },
+  "notes": [
+    "Учебные синтетические журналы, не реальная инфраструктура.",
+    "Время включает парсинг, запись SQLite, корреляцию и сохранение оповещений; загрузка модели не включена.",
+    "Пиковый RSS — максимум рабочего набора всего процесса, включая Python, PyTorch и предыдущий прогон.",
+    "Показатели нейронной модели на независимой тестовой выборке сохранены отдельно в training_metrics.json.",
+    "Доля ложных оповещений = оповещения на штатных источниках / все оповещения."
+  ]
+}

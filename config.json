@@ -1,0 +1,13 @@
+{
+  "database": "data/siem.sqlite3",
+  "model_path": "artifacts/model.pt",
+  "window_size": 32,
+  "window_step": 8,
+  "session_gap_seconds": 1800,
+  "warning_threshold": 0.75,
+  "incident_threshold": 0.9,
+  "rules_enabled": true,
+  "neural_enabled": true,
+  "host": "127.0.0.1",
+  "port": 8765
+}
